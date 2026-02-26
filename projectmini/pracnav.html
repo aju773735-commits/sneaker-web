@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Navbar with Center Search</title>
+<style>
+    body{
+        margin: 0;
+        font-family: Arial;
+    }
+
+    .navbar{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 12px 20px;
+        background: #8a0808;
+        color: white;
+    }
+
+    /* Center search bar */
+    .center-box{
+        flex: 1;
+        display: flex;
+        justify-content: center;
+    }
+
+    .search-box{
+        display: flex;
+        gap: 10px;
+    }
+
+    .search-box input{
+        padding: 10px;
+        border-radius: 10px;
+        border: none;
+        width: 300px;
+    }
+
+    .search-box button{
+        padding: 7px 12px;
+        border: none;
+        background: #eb0808;
+        color: white;
+        /* cursor: pointer; */
+        border-radius: 10px;
+    }
+
+    .nav-links{
+        display: flex;
+        list-style: none;
+        gap: 25px;
+        margin-left: 20px;
+    }
+
+    .nav-links a{
+        color: white;
+        text-decoration: none;
+        font-size: 16px;
+    }
+
+    .logo{
+        font-size: 22px;
+        font-weight: bold;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <div class="logo">MyShop</div>
+
+    <!-- CENTER SEARCH -->
+    <div class="center-box">
+        <div class="search-box">
+            <input type="text" placeholder="Search...">
+            <button>Search</button>
+        </div>
+    </div>
+
+    <!-- RIGHT SIDE MENU -->
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Cart</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Log In</a></li>
+    </ul>
+</div>
+
+</body>
+</html>

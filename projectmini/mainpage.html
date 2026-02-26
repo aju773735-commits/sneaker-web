@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ShoeStore</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+          .product-img {
+            width: 100%;
+            height: 380px;
+            object-fit: contain;
+            background: #f8f8f8;
+            padding: 20px;
+            border-radius: 10px; 
+        }
+        .hero {
+            background: url('https://images.unsplash.com/photo-1542291026-7eec264c27ff') center/cover no-repeat;
+            height: 65vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 1px 1px 10px black;
+        }
+        .product-card img {
+            height: 220px;
+            object-fit: cover;
+        }
+        #nav{ position: sticky;
+        top: 0;
+    z-index: 1;}
+    
+   .card {
+    transition: 0.4s ease-in-out;
+ }
+
+.card:hover {
+    /* backdrop-filter: blur(100px); */
+    /* background: rgba(255, 255, 255, 0.2); */
+    transform: translatey(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+    
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark" id="nav">
+    <div class="container-fluid">
+        <a class="navbar-brand " href="#">shoestore </a>
+        
+        <div>
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="cart.html">Cart</a></li>
+                <li class="nav-item"><a class="nav-link" href="adout.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact1.html">Contact</a></li>
+                <li class="nav-item"><a class="nav-link" href="login.html">log in</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <h1 class="display-4 fw-bold">Step Into Comfort & Style</h1>
+    </section>
+
+    <!-- Shoes Section -->
+    <section class="container py-5" id="shoes">
+        <h2 class="text-center mb-4">Our Shoes Collection</h2>
+
+        <div class="row g-4">
+
+            <!-- Shoe 1 -->
+            <div class="col-md-4">
+                <div class="card product-card">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Running Shoes</h5>
+                        <p class="card-text">Perfect shoes for jogging and comfort.</p>
+                        <p class="fw-bold">₹1,999</p>
+                        <a href="shoe1.html" class="btn btn-outline-dark w-100">view</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Shoe 2 -->
+            <div class="col-md-4">
+                <div class="card product-card">
+                    <img src="nike.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">White Sneakers</h5>
+                        <p class="card-text">Classic white sneakers for daily wear.</p>
+                        <p class="fw-bold">₹1,799</p>
+                        <a href="shoe2.html" class="btn btn-outline-dark w-100">view</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Shoe 3 -->
+            <div class="col-md-4">
+                <div class="card product-card">
+                    <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">High-Top Shoes</h5>
+                        <p class="card-text">Stylish high-top shoes for streetwear fashion.</p>
+                        <p class="fw-bold">₹2,099</p>
+                        <a href="shoe3.html" class="btn btn-outline-dark w-100">view</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row g-4 mt-3">
+
+            <!-- Shoe 4-->
+            <div class="col-md-4">
+                <div class="card product-card">
+                    <img src="nike1.avif" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Nike vomero 18</h5>
+                        <p class="card-text">Womens Road Running shoes</p>
+                        <p class="fw-bold">₹2,999</p>
+                        <a href="shoe4.html" class="btn btn-outline-dark w-100">view</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Shoe 5 -->
+            <div class="col-md-4">
+                <div class="card product-card">
+                    <img src="nike2.avif" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Nike Gato LV8</h5>
+                        <p class="card-text">Mens Shoes</p>
+                        <p class="fw-bold">₹3,099</p>
+                        <a href="shoe5.html" class="btn btn-outline-dark w-100">view</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Shoe 6-->
+            <div class="col-md-4 mb-5">
+                <div class="card product-card">
+                    <img src="nike3.avif" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Nike Air Force 107 EP</h5>
+                        <p class="card-text">Mens Shoes</p>
+                        <p class="fw-bold">₹2,099</p>
+                        <a href="shoe6.html" class="btn btn-outline-dark w-100">view</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="row g-4">
+
+            <!-- Shoe 7 -->
+            <div class="col-md-4">
+                <div class="card product-card">
+                    <img src="nike4.avif" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Air Jordan MVP 92</h5>
+                        <p class="card-text"> Mens Shoes</p>
+                        <p class="fw-bold">₹1,499</p>
+                        <a href="#" class="btn btn-outline-dark w-100">view</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Shoe 8-->
+            <div class="col-md-4">
+                <div class="card product-card">
+                    <img src="nike5.avif" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Nike SB Air Jordan 4</h5>
+                        <p class="card-text">Mens shoes </p>
+                        <p class="fw-bold">₹2,499</p>
+                        <a href="#" class="btn btn-outline-dark w-100">view</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Shoe 9 -->
+            <div class="col-md-4">
+                <div class="card product-card">
+                    <img src="nike6.avif" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">KD18"slim Reaper"EP</h5>
+                        <p class="card-text">Basketball SHoes</p>
+                        <p class="fw-bold">₹5,999</p>
+                        <a href="shoe9.html" class="btn btn-outline-dark w-100">view</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+         
+
+    
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="bg-black text-center text-white py-2">
+        <p>© 2025 ShoeStore. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
